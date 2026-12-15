@@ -1,0 +1,18 @@
+[
+ {
+  "subir_em": "2026-12-15",
+  "arquivo": "achados-16-12-a-17-12.csv",
+  "desde": "2026-12-13T11:07:00-03:00",
+  "ate": "2026-12-16T05:32:00-03:00",
+  "url": "https://raw.githubusercontent.com/ArthurMendesArt/achados-pins/main/lotes/achados-16-12-a-17-12.csv",
+  "pins": 18
+ },
+ {
+  "subir_em": "2026-12-17",
+  "arquivo": "achados-18-12-a-18-12.csv",
+  "desde": "2026-12-15T11:07:00-03:00",
+  "ate": "2026-12-18T05:53:00-03:00",
+  "url": "https://raw.githubusercontent.com/ArthurMendesArt/achados-pins/main/lotes/achados-18-12-a-18-12.csv",
+  "pins": 12
+ }
+]
